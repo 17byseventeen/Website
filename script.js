@@ -36,7 +36,7 @@ const progressData = {
     13: { status: 'pending', content: 'Coming soon...' },
     14: { status: 'completed', content: 'Completed Life Below Water by organizing a beach clean-up in collaboration with my AP Seminar class.' },
     15: { status: 'pending', content: 'Thinking...' },
-    16: { status: 'pending', content: 'Coming Soon...' },
+    16: { status: 'completed', content: 'Completed peace justice and strong institutions by presenting the Global Child Biodiversity Declaration to delegates in Australia through an online meeting alongside the Centre for Global Education' },
     17: { status: 'completed', content: 'Completed Partnership for the Goals by partnering with multiple youth leaders across Canada to work together on achieving all 17 Sustainable Development Goals, building a collaborative network of passionate young people dedicated to making a difference.' }
 };
 
