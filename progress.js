@@ -106,11 +106,11 @@ const journeyData = {
         date: ''
     },
     16: { 
-        status: 'pending', 
+        status: 'completed', 
         title: 'Peace, Justice and Strong Institutions',
-        content: '',
-        impact: '',
-        date: ''
+        content: 'Completed peace justice and strong institutions by presenting the Global Child Biodiversity Declaration to delegates in Australia through an online meeting',
+        impact: 'Advocated for youth voices through a declaration that would be seen by delegates around the world and engaged in civic conversation',
+        date: 'November 2026'
     },
     17: { 
         status: 'completed', 
