@@ -69,9 +69,9 @@ const formerTeamData = [
         }
     },
     {
-        name: "TBD",
-        role: "none",
-        bio: "This spot on the team could belong to you!",
+        name: "Kate McLaughlin",
+        role: "Community Outreach and Engagement Coordinator",
+        bio: "",
         photo: "images/maria-photo.png",
         social: {
             // Add social media links if available
