@@ -60,9 +60,9 @@ const formerTeamData = [
         }
     },
     {
-        name: "TBD",
-        role: "None",
-        bio: "This spot on the team could belong to you!",
+        name: "Oluwadarasimi Adewole",
+        role: "New Brunswick Representative",
+        bio: "Dara is a 14-year-old student from Saint John, New Brunswick, who is passionate about youth advocacy, community engagement, and creating meaningful change. She is actively involved in Model United Nations and debate, serving as a Coaching Executive for her school’s MUN club, where she helps mentor and support fellow students. She is also a member of Key Club and participates in a variety of community service activities, including volunteering at soup kitchens, care homes, and libraries, tutoring students, and completing a hospital co-op placement where she has the opportunity to work alongside patients and gain firsthand experience in healthcare. Through Imagine NB, Dara has had the opportunity to engage with government officials and advocate for meaningful change, particularly surrounding racism, systemic inequalities, and the challenges faced by underrepresented communities. She is passionate about developing community initiatives that align with the United Nations Sustainable Development Goals and ensuring that younger generations have a voice in the issues that affect them. With a strong interest in science and healthcare, she hopes to pursue a future in medicine. Outside of her academic and community commitments, she enjoys reading, writing, baking, and listening to music. Dara believes that young people have the power to create meaningful change and that age should never be a barrier to making a difference! ",
         photo: "images/madhu-photo.png.JPG",
         social: {
             // Add social media links if available
